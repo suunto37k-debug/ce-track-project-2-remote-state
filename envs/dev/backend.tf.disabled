@@ -1,0 +1,9 @@
+terraform {
+  backend "s3" {
+    bucket         = "ce-track-remote-state-945fff43"
+    key            = "dev/terraform.tfstate"
+    region         = "us-east-1"
+    dynamodb_table = "ce-track-remote-state-locks-945fff43"
+    encrypt        = true
+  }
+}
